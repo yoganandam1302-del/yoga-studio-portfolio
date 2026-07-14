@@ -4,7 +4,7 @@ const Navbar = ({ theme, toggleTheme }) => {
   return (
     <nav className="navbar">
       <div className="logo-container">
-        <a href="#">
+        <a href="#" style={{ display: 'flex', alignItems: 'center', gap: '12px', textDecoration: 'none' }}>
           <svg className="logo-svg" viewBox="0 0 240 50" fill="currentColor">
             <text x="10" y="35" fontFamily="'Space Grotesk', sans-serif" fontSize="28" fontWeight="bold" fill="var(--title-color)">YOGA STUDIO</text>
           </svg>

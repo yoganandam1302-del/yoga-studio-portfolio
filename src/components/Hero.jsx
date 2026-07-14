@@ -72,10 +72,10 @@ const Hero = () => {
       <canvas id="particles-canvas" ref={canvasRef}></canvas>
       <div className="hero-content floating">
         <h1>Hello, I'm <span className="highlight">Yoganandam</span></h1>
-        <h2>Web Developer & AI Enthusiast</h2>
+        <h2>Web Developer</h2>
         <div style={{ marginTop: '30px', display: 'flex', gap: '20px', justifyContent: 'center' }}>
           <a href="#projects" className="btn">View My Work</a>
-          <a href="resume.pdf" target="_blank" rel="noopener noreferrer" className="btn">Download Resume</a>
+          <a href="resume.pdf" target="_blank" rel="noopener noreferrer" className="btn">View Resume</a>
         </div>
       </div>
     </section>
